@@ -1,0 +1,30 @@
+{
+  "name": "-m3-w3-d3-homework-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nicoleossai123/-m3-w3-d3-homework-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nicoleossai123/-m3-w3-d3-homework-/issues"
+  },
+  "homepage": "https://github.com/Nicoleossai123/-m3-w3-d3-homework-#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.3",
+    "pug": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "sass": "^1.93.2"
+  }
+}
